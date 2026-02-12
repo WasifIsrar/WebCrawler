@@ -38,7 +38,7 @@ private static File file=new File("ResponseCode.json");
 public static void main(String[] args){
 	
 	page=new MainPage();
-	domains.add("https://spotify-poc-apimatic.pages.dev/");
+	domains.add("https://apimatic-poc-pp.pages.dev/");
 	Iterator<String> iterate_domains=domains.iterator();
 	while(iterate_domains.hasNext()) {
 	String domain=iterate_domains.next();
